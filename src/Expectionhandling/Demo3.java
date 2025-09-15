@@ -1,0 +1,25 @@
+package Expectionhandling;
+import java.security.InvalidParameterException;
+
+public class Demo3
+{
+
+
+	
+	
+		public static void main(String[] args) {
+			// InvalidParameterException
+
+			int age = 22;
+
+			if (age < 18) {
+				throw new InvalidParameterException("Only 18 plus allowed");
+				// not eligible for voting
+			} else {
+				System.out.println("Can vote");
+			}
+		}
+
+	}
+
+

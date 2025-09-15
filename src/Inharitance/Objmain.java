@@ -9,7 +9,7 @@ public class Objmain extends Obj2
 		h1.printCity();
 		
 		h1.printName();
-		(().printColor();
+//		h1.printColor();
 		
 	}
 

@@ -22,9 +22,10 @@ public class Projectmain
 	
 //		if( show==)
 		
+		
 			
 		
-			h2.Adition(input1, input2, input3, input4, input5);
+//			h2.Adition(input1, input2, input3, input4, input5);
 		
 		
 //		h2.Adition(input1, input2, input3, input4, input5);
