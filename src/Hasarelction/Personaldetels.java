@@ -16,10 +16,10 @@ public class Personaldetels
 	public void setMothername(String mothername) {
 		this.mothername = mothername;
 	}
-	@Override
-	public String toString() {
-		return "Personaldetels [fathername=" + fathername + ", mothername=" + mothername + "]";
-	}
+//	@Override
+//	public String toString() {
+//		return "Personaldetels [fathername=" + fathername + ", mothername=" + mothername + "]";
+//	}
 	
 
 }
